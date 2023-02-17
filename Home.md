@@ -1,1 +1,3 @@
-Welcome to the connect-your-tribe-squad-page wiki!
+# Squad Page 
+
+Tijdens deze sprint heb ik ook gewerkt aan een squad page
