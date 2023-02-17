@@ -8,7 +8,7 @@ Er is ook een planning te zien in de projects tab!
 Ik heb mijn wiki ingedeeld volgens de developers lifecycle: 
 <br>
 <br>
-[🌷 - Profile Card ](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki)
+[🌷 - Squad Page](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki)
 <br>
 [🫧 - Analyse](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki/Analyse)
 <br>
