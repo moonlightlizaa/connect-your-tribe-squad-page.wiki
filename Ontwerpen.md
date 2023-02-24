@@ -12,6 +12,12 @@ Inhoudsopgave:
 
 ## Eerste Schetsen 🌷
 
+De eerste dag heb ik na het brainstormen met mijn team over filteren en sorteren ook nog schetsen gemaakt met ideeën voor mijn squad page. 
+Ik heb eerst wat inspiratie erbij gezocht op Pinterest en Behance. 
+
+Hieronder heb ik een overzicht met de schetsen die ik op de eerste dag heb gemaakt. Ik heb verschillende ideeën geschetst op mijn iPad. 
+
+![Sprint 7 -14](https://user-images.githubusercontent.com/106411511/221317627-1aa4d716-060a-4473-8462-abcf7e564476.jpg)
 
 ## Schetsen 🌷
 
