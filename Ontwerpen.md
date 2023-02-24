@@ -10,12 +10,20 @@ https://www.figma.com/file/8QlMgq7c7fTeA4egGwauqq/squad-page?node-id=0%3A1&t=AYu
 
 ## Schetsen
 
+Schetsen zijn op mijn iPad ik moet ze nog even exporteren :) coming sooon!
+
 ## Figma
+
+Ik heb voor mijn Figma design voor nu even mijn eigen naam en foto's gebruikt, omdat dat sneller ging en het toch alleen een voorbeeld voor de indeling moest zijn! 🌷
 
 ### Mobile
 
+<img width="679" alt="Screenshot 2023-02-24 at 11 15 43 AM" src="https://user-images.githubusercontent.com/106411511/221153178-d6aae171-08c0-4606-a7ce-a93194dfd507.png">
+
 
 ### Tablet 
+
+<img width="1123" alt="Screenshot 2023-02-24 at 11 16 00 AM" src="https://user-images.githubusercontent.com/106411511/221153237-d81877e9-4fed-4cac-8fe1-1bb7cb03fbae.png">
 
 ### Laptop
 
