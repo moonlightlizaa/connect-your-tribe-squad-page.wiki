@@ -41,7 +41,8 @@ Ik heb voor mijn Figma design voor nu even mijn eigen naam en foto's gebruikt, o
 
 ### Mobile
 
-<img width="679" alt="Screenshot 2023-02-24 at 11 15 43 AM" src="https://user-images.githubusercontent.com/106411511/221153178-d6aae171-08c0-4606-a7ce-a93194dfd507.png">
+<img width="1120" alt="Screenshot 2023-02-24 at 11 28 57 PM" src="https://user-images.githubusercontent.com/106411511/221306054-d5e58a02-f033-4f58-a87d-13b326669b47.png">
+
 
 
 ### Tablet 
