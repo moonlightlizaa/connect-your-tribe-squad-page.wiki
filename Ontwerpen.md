@@ -2,17 +2,40 @@
 
 Ik heb tijdens de ontwerpfase schetsen gemaakt voor mobile, tablet en laptop. Na het maken van de schetsen op mijn iPad, heb ik ook mijn schetsen in Figma gemaakt, zodat ik kan werken met kleur en andere details. 
 
-Voor het ontwerp heb ik gekozen om het op Apple Music te laten lijken. Ik kwam op dit idee nadat ik mijn profile card vorige week op de app store heb laten lijken.
 
 Inhoudsopgave:
 
 
 
-## Schetsen
+## Schetsen 🌷
 
-Schetsen zijn op mijn iPad ik moet ze nog even exporteren :) coming sooon!
+Na een nachtje slapen en nadenken over mijn squad page heb ik na de eerste schetsen die ik op school had gemaakt, nog een paar gemaakt en heb ik een nieuw idee bedacht voor hoe ik wil dat mijn squad page eruit ziet. 
 
-## Figma
+Voor het ontwerp heb ik gekozen om het op Apple Music te laten lijken. Ik kwam op dit idee nadat ik mijn profile card vorige week op de app store heb laten lijken.
+
+
+### Mobile
+
+Ik heb hier de mobile versie schets, omdat het scherm wat kleiner is heb ik hier geen sidebar kunnen maken. Ik heb dit vervangen voor een menu dat je kan openen en sluiten. Hiermee kan je van squad wisselen.
+
+![Sprint 7 -8](https://user-images.githubusercontent.com/106411511/221304666-469b4fb4-3cc6-4994-b4e3-787ad8cf868d.jpg)
+
+
+### Tablet
+
+Voor de tablet/iPad versie kan is er wel een sidebar beschikbaar, omdat er wat meer op het scherm past. Ik heb tijdens het schetsen ook al bedacht dat ik de layout kan maken met een combinatie van CSS Grid en Flexbox. 
+
+![Sprint 7 -4](https://user-images.githubusercontent.com/106411511/221304693-bf69143c-b2c6-47ff-ae8e-521644e51103.jpg)
+
+
+### Laptop
+
+De laptop/desktop versie lijkt veel op de tablet versie. Er zijn niet echt veel verschillen. 
+
+![Sprint 7 -7](https://user-images.githubusercontent.com/106411511/221304710-d6c66706-5ef6-493e-b278-d7f33c429e5f.jpg)
+
+
+## Figma 🌷
 
 Ik heb voor mijn Figma design voor nu even mijn eigen naam en foto's gebruikt, omdat dat sneller ging en het toch alleen een voorbeeld voor de indeling moest zijn! 🌷
 
