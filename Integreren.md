@@ -1,5 +1,7 @@
 # Integreren
 
+Dit zijn de stappen die ik heb uitgevoerd om mijn site live te krijgen🌷. Ze zijn eigenlijk bijna altijd dezelfde stappen. 
+
 ## Github Desktop
 
 Ik heb als eerste een fork gemaakt van de originele repository en het geopend (en natuurlijk een clone gemaakt) in GitHub Desktop.
