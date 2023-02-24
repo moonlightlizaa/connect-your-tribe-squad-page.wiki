@@ -5,7 +5,7 @@ Ik heb tijdens de ontwerpfase schetsen gemaakt voor mobile, tablet en laptop. Na
 Voor het ontwerp heb ik gekozen om het op Apple Music te laten lijken. Ik kwam op dit idee nadat ik mijn profile card vorige week op de app store heb laten lijken.
 
 Inhoudsopgave:
-https://www.figma.com/file/8QlMgq7c7fTeA4egGwauqq/squad-page?node-id=0%3A1&t=AYusPdW9o1hFejkv-1
+
 
 
 ## Schetsen
