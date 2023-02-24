@@ -11,3 +11,9 @@ Ik heb een lighthouse audit uitgevoerd op mijn pagina. Ik kwam er gelijk achter 
 ## Keyboard Test
 
 Je kan wel door mijn filter menu en sidebar heen gaan met de keyboard. Ik kan nog niet door de members heen gaan met mijn keyboard. Ik zou even moeten kijken waardoor dit komt.
+
+## Polypane
+
+Tijdens het bouwen gebruik ik Polypane om makkelijker te kunnen zien hoe mijn website er responsive uitziet. Hierdoor zie ik ook meteen dat ik mijn menu voor de mobile versies niet responsive heb gemaakt. 
+
+<img width="1792" alt="Screenshot 2023-02-25 at 12 28 13 AM" src="https://user-images.githubusercontent.com/106411511/221320415-d5509a99-2131-45fd-9b9f-0032045cde5d.png">
