@@ -5,8 +5,6 @@ Ik heb tijdens de ontwerpfase schetsen gemaakt voor mobile, tablet en laptop. Na
 
 Inhoudsopgave:
 
-
-<br>
 [Definitieve Schetsen 🌷](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki/Ontwerpen#schetsen-)
 <br>
 [Definitieve Figma 🌷](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki/Ontwerpen#figma-)
