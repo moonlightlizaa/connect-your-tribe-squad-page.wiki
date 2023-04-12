@@ -5,6 +5,7 @@ Hier heb ik gedocumenteerd wat ik heb gedaan om mijn squad page te maken!
 ### Inhoud:
 
 [De Basics🫧🌷](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki/Bouwen/#de-basics)
+<br>
 [Filteren🌷🫧](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki/Bouwen/#filteren-route-maken-in-index)
 
 ## De Basics 
