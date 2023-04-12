@@ -1,5 +1,7 @@
 # Bouwen
 
+Hier heb ik gedocumenteerd wat ik heb gedaan om mijn squad page te maken! 
+
 ## De Basics 
 
 Ik heb als eerste stap de files van mijn Profile Card overgenomen om te beginnen met mijn Squad Page. 
