@@ -26,6 +26,9 @@ Daarna heb ik als eerste geprobeerd om de member avatar te laten zien door `<%= 
 
 Om dit te doen voor alle members heb ik dit toegevoegd:  `<% squad.members.forEach(member => { %>` De forEach loop zorgt ervoor dat ik alle members in de API op mijn pagina krijg. 
 
+### Placeholder Image
+
+Ik heb ook een placeholder image toegevoegd met een if/else statement. Dit zorgt ervoor dat als een member nog geen avatar heeft toegevoegd aan de API er wel een ander plaatje word geladen, in plaats van niets. 
 
 
 ## Filteren: Route maken in index
