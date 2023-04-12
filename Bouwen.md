@@ -2,6 +2,11 @@
 
 Hier heb ik gedocumenteerd wat ik heb gedaan om mijn squad page te maken! 
 
+### Inhoud:
+
+[De Basics🫧🌷](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki/Bouwen/#de-basics)
+[Filteren🌷🫧](https://github.com/moonlightlizaa/connect-your-tribe-squad-page/wiki/Bouwen/#filteren-route-maken-in-index)
+
 ## De Basics 
 
 Ik heb als eerste stap de files van mijn Profile Card overgenomen om te beginnen met mijn Squad Page. 
@@ -20,6 +25,8 @@ Daarna heb ik als eerste geprobeerd om de member avatar te laten zien door `<%= 
 
 Om dit te doen voor alle members heb ik dit toegevoegd:  `<% squad.members.forEach(member => { %>` De forEach loop zorgt ervoor dat ik alle members in de API op mijn pagina krijg. 
 
+
+
 ## Filteren: Route maken in index
 
 Ik wou graag dat je kan filteren op naam en achternaam. Tijdens een workshop van Justus hebben wij geleerd hoe wij dit kunnen doen. Ik heb het begin hiervan ook gekopieerd van het voorbeeld tijdens de workshop. 
@@ -29,6 +36,8 @@ Nadat ik dit had gedaan wilde ik ook nog op een desc direction kunnen filteren. 
 ### Uitleg if/else statement:
 Als `orderDirection` gelijk is aan `"desc"` dan word `"&direction=DESC"` toegevoegd aan `"squadUrl"`, zo niet dan word `"&direction=ASC"`
 toegevoegd. Dit zorgt ervoor dat ik mijn pagina kan sorteren op ASC en DESC direction.
+
+<br>
 
 ![222](https://user-images.githubusercontent.com/106411511/231467054-cd624e4b-8023-452c-87ef-035978c816c8.jpg)
 
